@@ -2,22 +2,22 @@
 
 <p align="center">
   💻 Systems Information Engineer <br>
-  🚀 Passionate about software development, databases, and technology <br>
-   📊 Interested in Data Science and analytics
+  🚀 Passionate about Software Development, Databases, and Technology <br>
+   📊 Interested in Data Science and Analytics
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Systems Information Engineer focused on software development, technical support, database management, and data analysis.  
-I enjoy solving problems, learning new technologies, and building systems that improve processes, user experience, and decision-making through data.
+I'm a Systems Information Engineer with knowledge in software development, database management, and data analysis.  
+Currently learning more about Data Science, web development, Power BI, and improving my English communication skills.
 
-- 🔧 Experience with SQL, database management, and data handling
-- 📊 Interested in Data Science, backend development, and IT support
-- 🌱 Currently improving my English and learning new technologies
+- 🔧 Experience with SQL, databases, and data handling
+- 📊 Interested in Data Science, backend development, and analytics
+- 🌱 Constantly learning new technologies and improving my technical skills
 - 🤝 Team player with communication and problem-solving skills
-- ⚡ Always curious about how things work
+- ⚡ Curious about technology and how things work
 
 ---
 
@@ -40,23 +40,6 @@ I enjoy solving problems, learning new technologies, and building systems that i
 - 🐍 Python for Data Science
 - 📈 Power BI
 - 🇺🇸 English Communication Skills
-- ☁️ Cloud & IT Support
-
----
-
-## 📂 Featured Projects
-
-### 🔹 Inventory Management System
-Developed a system to manage products, inventory, users, and reports efficiently.
-
-### 🔹 Data Analysis Projects
-Projects focused on data cleaning, visualization, and analysis using Python, SQL, Jupyter Notebook, and Power BI.
-
-### 🔹 Database Projects
-Development and optimization of SQL databases for academic and practical projects.
-
-### 🔹 Web Applications
-Web applications built with HTML, CSS, JavaScript, and backend logic.
 
 ---
 
